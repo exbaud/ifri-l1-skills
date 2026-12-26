@@ -1,0 +1,24 @@
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+# Secrets et données personnelles
+.env
+.env.*
+*.pem
+*.key
+sensitive/
+# Sources de cours (ne pas publier)
+sources/
+*.pdf
+*.docx
+*.pptx
